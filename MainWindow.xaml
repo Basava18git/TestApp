@@ -1,0 +1,16 @@
+﻿<Window x:Class="TestApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TestApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <ListBox Name="lstbox1" Width="250" HorizontalAlignment="Left"/>
+        <Button Name="tglecolor" Content="Toggle Color"  Click="tglecolor_Click" Style="{StaticResource Buttonattribute}" />
+        <Button Name="geneSum" Content="Sum" Click="geneSum_Click" Style="{StaticResource Buttonattribute}" Margin="400,0,0,0"/>
+        <Label Content="SUM"  Width="100" Margin="150,375,-150,10" FontSize="30"  />
+        <TextBox Name="totalsum" Margin="450,375,-100,10" Width="175" Text="SUM" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" FontSize="25" Foreground="LightGray"/>
+    </Grid>
+</Window>
